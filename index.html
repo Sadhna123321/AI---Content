@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Content Generator</title>
+
+    <link rel="stylesheet" href="AI.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+       
+        <header>
+            <div>
+                <h1>🤖 AI Content Generator</h1>
+                <p>Powered by Gemini AI</p>
+            </div>
+
+            <div class="status">
+                <span id="statusDot"></span>
+                <span id="statusText">Ready</span>
+            </div>
+        </header>
+
+
+        
+        <main>
+
+         
+            <section class="input-card">
+
+                <h2>Ask Gemini AI</h2>
+
+                <label for="userInput">
+                    Your Question / Topic
+                </label>
+
+                <textarea
+                    id="userInput"
+                    placeholder="Example: Explain JavaScript in simple words..."
+                ></textarea>
+
+
+                <label for="longText">
+                    Text for Summarization
+                </label>
+
+                <textarea
+                    id="longText"
+                    placeholder="Paste your long text here..."
+                ></textarea>
+
+
+                
+                <div class="buttons">
+
+                    <button id="askBtn">
+                        🤖 Ask Me
+                    </button>
+
+                    <button id="summaryBtn">
+                        📝 Summarize
+                    </button>
+
+                    <button id="ideaBtn">
+                        💡 Generate Ideas
+                    </button>
+
+                    <button id="defineBtn">
+                        📖 Define
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Gemini is thinking...</p>
+            </div>
+
+
+            <div id="errorBox" class="error hidden">
+                <strong>⚠️ Error</strong>
+                <p id="errorMessage"></p>
+            </div>
+
+
+            <section class="output-card">
+
+                <div class="output-header">
+
+                    <h2>✨ AI Response</h2>
+
+                    <button id="clearBtn">
+                        Clear
+                    </button>
+
+                </div>
+
+                <div id="output">
+                    Your AI-generated response will appear here...
+                </div>
+
+            </section>
+
+            <!-- <section class="concept-card">
+
+                <h2>📚 ES6+ Concepts Used</h2>
+
+                <div class="concepts">
+
+                    <span>let / const</span>
+                    <span>Arrow Functions</span>
+                    <span>Template Literals</span>
+                    <span>Destructuring</span>
+                    <span>Spread Operator</span>
+                    <span>Rest Operator</span>
+                    <span>map()</span>
+                    <span>filter()</span>
+                    <span>reduce()</span>
+                    <span>Promises</span>
+                    <span>async / await</span>
+                    <span>fetch()</span>
+                    <span>Error Handling</span>
+                    <span>Loading State</span>
+
+                </div>
+
+            </section> -->
+
+        </main>
+
+
+        <footer>
+            <p>Phase 4 Project | AI-Powered Content Generator</p>
+        </footer>
+
+    </div>
+
+
+    <script src="AI.js"></script>
+
+</body>
+</html>
